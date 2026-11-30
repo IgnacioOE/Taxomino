@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 public partial class MenuController
@@ -14,6 +15,15 @@ public partial class MenuController
         if (MainMenuView == null) MainMenuView = canvas.transform.Find("MainMenu")?.gameObject;
         if (InstructionsView == null) InstructionsView = canvas.transform.Find("instruccpanel")?.gameObject;
         if (CreditsView == null) CreditsView = canvas.transform.Find("Cr\u00e9ditosPanel")?.gameObject;
+        DisableInformationTextRaycasts(InstructionsView);
+        DisableInformationTextRaycasts(CreditsView);
+    }
+
+    private static void DisableInformationTextRaycasts(GameObject panel)
+    {
+        if (panel == null) return;
+        foreach (TMP_Text label in panel.GetComponentsInChildren<TMP_Text>(true))
+            label.raycastTarget = false;
     }
 
     public void ShowMainMenu()

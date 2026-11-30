@@ -45,6 +45,12 @@ public partial class GameNetworkManager
         {
             HandleSkip(photonEvent.Sender, skipRevision);
         }
+        else if (photonEvent.Code == InvalidPlacementEvent && PhotonNetwork.IsMasterClient
+            && photonEvent.CustomData is object[] invalid && invalid.Length == 2
+            && invalid[0] is int invalidRevision && invalid[1] is int invalidTileId)
+        {
+            HandleInvalidPlacement(photonEvent.Sender, invalidRevision, invalidTileId);
+        }
         else if (photonEvent.Code == RejectedEvent
             && photonEvent.Sender == PhotonNetwork.MasterClient.ActorNumber
             && photonEvent.CustomData is string reason)

@@ -113,6 +113,7 @@ public class GameSetup : MonoBehaviour
         }
 
         State.IsGameStarted = true;
+        State.telemetry.Begin();
         return true;
     }
 

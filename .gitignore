@@ -34,6 +34,7 @@
 *.tmp
 sysinfo.txt
 mono_crash.*
+/Telemetry/
 
 # Instrucciones locales
 AGENTS.md

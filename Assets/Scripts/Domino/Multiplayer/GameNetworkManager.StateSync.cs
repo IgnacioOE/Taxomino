@@ -10,6 +10,7 @@ public partial class GameNetworkManager
 
     private void PublishState()
     {
+        SaveCompletedTelemetry();
         authoritativeRevision++;
         int localActor = PhotonNetwork.LocalPlayer.ActorNumber;
         foreach (int actor in playerActorNumbers)

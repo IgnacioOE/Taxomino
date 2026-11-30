@@ -142,9 +142,14 @@ public class TileDragHandler : MonoBehaviour, IPointerDownHandler, IBeginDragHan
             ReturnToHand();
             return;
         }
-        if (!networkManager.IsLocalTurn || !board.TrySnap(rect.position, view.TileId, quarterTurns,
-            out BoardTilePlacement placement))
+        if (!networkManager.IsLocalTurn)
         {
+            ReturnToHand();
+            return;
+        }
+        if (!board.TrySnap(rect.position, view.TileId, quarterTurns, out BoardTilePlacement placement))
+        {
+            networkManager.ReportInvalidPlacement(view.TileId);
             ReturnToHand();
             return;
         }

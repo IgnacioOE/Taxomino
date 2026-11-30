@@ -9,6 +9,7 @@ public partial class GameNetworkManager
         if (IsActionPending) return false;
         if (!TryFindPlacement(tileId, placeOnLeft, out BoardTilePlacement placement))
         {
+            ReportInvalidPlacement(tileId);
             RejectLocal("No hay una posicion disponible para esa ficha en el extremo elegido.");
             return false;
         }
@@ -95,6 +96,7 @@ public partial class GameNetworkManager
         }
         if (!TryCommitPlacement(playerIndex, tileId, firstCell, quarterTurns, out string error))
         {
+            if (GameRules.CanAct(State, playerIndex)) State.telemetry.RecordInvalidPlay();
             RejectActor(actorNumber, error);
             return false;
         }

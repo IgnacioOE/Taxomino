@@ -71,6 +71,7 @@ public class GameActions
         {
             int tileId = TakeFromDrawPile();
             game.hands[playerIndex].Add(tileId);
+            game.telemetry.RecordDraw();
 
             if (GameRules.HasPlayableTile(game, playerIndex))
             {
@@ -79,6 +80,7 @@ public class GameActions
         }
 
         // Una sola pesca por turno; si no sirve o no hay pozo, se pasa.
+        game.telemetry.RecordPass(true);
         PassTurn();
         return DrawResult.TurnPassed;
     }
@@ -90,6 +92,7 @@ public class GameActions
             return false;
         }
 
+        game.telemetry.RecordPass(false);
         PassTurn();
         return true;
     }

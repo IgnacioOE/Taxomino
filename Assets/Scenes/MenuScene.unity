@@ -3261,7 +3261,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 795445829}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 843760869}
+        m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
+        m_MethodName: ShowMainMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &795445829
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3657,9 +3669,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8b6806e1234ccf4baf9e32e7bc4ecf7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerNameInput: {fileID: 0}
-  roomNameInput: {fileID: 0}
-  confirmCreateRoomButton: {fileID: 0}
+  playerNameInput: {fileID: 404960936}
+  roomNameInput: {fileID: 1279920843}
+  confirmCreateRoomButton: {fileID: 662316404}
   MainView: {fileID: 1507535842}
   CreateRoomView: {fileID: 1929346486}
   LobbyRoomView: {fileID: 465895656}
@@ -3667,9 +3679,9 @@ MonoBehaviour:
   roomListContainer: {fileID: 1718881654}
   roomPrefab: {fileID: 1208755984897026163, guid: dc4ad213e8dfbb24eb69ca6be1b75a8d, type: 3}
   btnUpdate: {fileID: 1136811949}
-  MainMenuView: {fileID: 0}
-  InstructionsView: {fileID: 0}
-  CreditsView: {fileID: 0}
+  MainMenuView: {fileID: 1489359133}
+  InstructionsView: {fileID: 1289188186}
+  CreditsView: {fileID: 1126626341}
   createRoomButton: {fileID: 2085407746}
   joinRoomButton: {fileID: 1767329394}
   playerNames: {fileID: 2090765243}
@@ -3835,6 +3847,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 851701040}
   m_CullTransparentMesh: 1
+--- !u!1 &858539291
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 858539293}
+  - component: {fileID: 858539292}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &858539292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 858539291}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5af5c8db548506d4bbf73a4b56ca7288, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  musicClip: {fileID: 8300000, guid: e781ccda26089c7419b7123c9401280b, type: 3}
+  volume: 0.15
+--- !u!4 &858539293
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 858539291}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1002.62054, y: 505.27576, z: 2.0933545}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &896241959
 GameObject:
   m_ObjectHideFlags: 0
@@ -3998,7 +4056,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 907687852}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 843760869}
+        m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
+        m_MethodName: ShowMainView
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &907687852
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5538,7 +5608,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1289188187
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5689,7 +5759,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 843760869}
         m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
-        m_MethodName: ShowFindRoom
+        m_MethodName: ShowMainMenu
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -7365,7 +7435,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1647378689}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 843760869}
+        m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
+        m_MethodName: QuitGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1647378689
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8161,7 +8243,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1773617844}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 843760869}
+        m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
+        m_MethodName: ShowCredits
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1773617844
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9436,7 +9530,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2125282563}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 843760869}
+        m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
+        m_MethodName: ShowInstructions
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2125282563
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9557,7 +9663,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2138332259}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 843760869}
+        m_TargetAssemblyTypeName: MenuController, Assembly-CSharp
+        m_MethodName: ShowMainMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2138332259
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9605,3 +9723,4 @@ SceneRoots:
   - {fileID: 896241962}
   - {fileID: 843760866}
   - {fileID: 1680666241}
+  - {fileID: 858539293}

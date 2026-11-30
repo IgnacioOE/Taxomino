@@ -8,6 +8,7 @@ public class GameState
     internal readonly List<int> drawPile = new List<int>();
     internal readonly List<Vector2Int> board = new List<Vector2Int>();
     internal readonly List<BoardTilePlacement> boardPlacements = new List<BoardTilePlacement>();
+    internal readonly MatchTelemetry telemetry = new MatchTelemetry();
     private int[] remoteHandCounts;
     private int remoteDrawPileCount;
 

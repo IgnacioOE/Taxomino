@@ -34,6 +34,7 @@ public partial class GameNetworkManager
 
     private void PublishLocalPreview()
     {
+        SaveCompletedTelemetry();
         authoritativeRevision++;
         receivedRevision = authoritativeRevision;
         StateUpdated?.Invoke();
@@ -43,6 +44,7 @@ public partial class GameNetworkManager
     {
         if (!TryCommitPlacement(LocalPlayerIndex, tileId, firstCell, quarterTurns, out string error))
         {
+            if (GameRules.CanAct(State, LocalPlayerIndex)) State.telemetry.RecordInvalidPlay();
             RejectLocal(error);
             return false;
         }
